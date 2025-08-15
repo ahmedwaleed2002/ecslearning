@@ -1,0 +1,12 @@
+{
+  "kind": "collectionType",
+  "collectionName": "team_values",
+  "info": { "singularName": "team-value", "pluralName": "team-values", "displayName": "Team Value" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "description": { "type": "text" },
+    "icon": { "type": "string" }
+  }
+}
+

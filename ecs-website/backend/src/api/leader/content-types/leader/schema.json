@@ -1,0 +1,13 @@
+{
+  "kind": "collectionType",
+  "collectionName": "leaders",
+  "info": { "singularName": "leader", "pluralName": "leaders", "displayName": "Leader" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "position": { "type": "string" },
+    "bio": { "type": "text" },
+    "photo": { "type": "media" }
+  }
+}
+

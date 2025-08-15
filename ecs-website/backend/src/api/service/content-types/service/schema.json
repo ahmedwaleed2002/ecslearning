@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services",
+  "info": {
+    "singularName": "service",
+    "pluralName": "services",
+    "displayName": "Service"
+  },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "shortDescription": { "type": "text" },
+    "longDescription": { "type": "richtext" },
+    "thumbnail": { "type": "media" },
+    "detailsImage": { "type": "media" },
+    "slug": { "type": "uid", "targetField": "name", "required": true }
+  }
+}
+

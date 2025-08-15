@@ -1,0 +1,16 @@
+{
+  "kind": "singleType",
+  "collectionName": "company_info",
+  "info": { "singularName": "company-info", "pluralName": "company-info", "displayName": "Company Info" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "description": { "type": "text" },
+    "addressLine1": { "type": "string" },
+    "addressLine2": { "type": "string" },
+    "city": { "type": "string" },
+    "country": { "type": "string" },
+    "phoneNumbers": { "type": "json" },
+    "emails": { "type": "json" }
+  }
+}
+

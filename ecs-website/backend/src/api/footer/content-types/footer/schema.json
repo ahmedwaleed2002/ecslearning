@@ -1,0 +1,12 @@
+{
+  "kind": "singleType",
+  "collectionName": "footer",
+  "info": { "singularName": "footer", "pluralName": "footer", "displayName": "Footer" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "description": { "type": "text" },
+    "social": { "type": "json" },
+    "links": { "type": "json" }
+  }
+}
+

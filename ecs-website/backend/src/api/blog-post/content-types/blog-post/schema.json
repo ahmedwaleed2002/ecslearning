@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog_posts",
+  "info": { "singularName": "blog-post", "pluralName": "blog-posts", "displayName": "Blog Post" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "excerpt": { "type": "text" },
+    "content": { "type": "richtext" },
+    "image": { "type": "media" },
+    "date": { "type": "date" },
+    "author": { "type": "string" },
+    "readTime": { "type": "integer" },
+    "category": { "type": "relation", "relation": "manyToOne", "target": "api::category.category" }
+  }
+}
+

@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "metrics",
+  "info": { "singularName": "metric", "pluralName": "metrics", "displayName": "Metric" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "value": { "type": "string", "required": true },
+    "suffix": { "type": "string" },
+    "description": { "type": "text" },
+    "order": { "type": "integer" }
+  }
+}
+

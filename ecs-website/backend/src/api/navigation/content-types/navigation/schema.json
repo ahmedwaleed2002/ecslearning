@@ -1,0 +1,10 @@
+{
+  "kind": "singleType",
+  "collectionName": "navigation",
+  "info": { "singularName": "navigation", "pluralName": "navigation", "displayName": "Navigation" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "links": { "type": "json" }
+  }
+}
+
